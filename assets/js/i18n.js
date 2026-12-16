@@ -96,7 +96,7 @@ const translations = {
     'availability.canada': 'Canada',
     'availability.canada.dates': 'February & March 2026',
     'availability.italy': 'Italy',
-    'availability.italy.dates': 'September 2026',
+    'availability.italy.dates': 'October 2027',
     
     // Contact
     'contact.eyebrow': 'Get in Touch',
@@ -255,8 +255,8 @@ const translations = {
     'tours.page.selector.title1': 'The Full Tuscan Experience',
     'tours.page.selector.title2': 'Activities & Experiences',
     'tours.page.selector.title3': 'Day Experience',
-    'tours.page.selector.dates1': 'September 1 – 7, 2026',
-    'tours.page.selector.dates2': 'September 1 – 7, 2026',
+    'tours.page.selector.dates1': 'October 1 – 7, 2027',
+    'tours.page.selector.dates2': 'October 1 – 7, 2027',
     'tours.page.selector.dates3': 'Flexible dates',
     'tours.page.selector.desc1': '7 days of culinary adventures with accommodation, all meals, activities, and transportation included.',
     'tours.page.selector.desc2': 'All the same culinary experiences and activities. Arrange your own accommodation in Florence.',
@@ -267,6 +267,8 @@ const translations = {
     
     // Tour Section Headers
     'tours.page.t1.title': 'The Full Tuscan Experience',
+    'tours.page.t1.price': '<strong>Estimated price:</strong> CAD $7,000 \u2013 $8,500',
+    'tours.page.t1.confirm': 'All activities, hotels and final prices will be confirmed in <strong>February 2027</strong>.',
     'tours.page.t1.desc': 'A complete week of culinary adventures through the heart of Florence and Tuscany. Accommodation, all meals, activities, and transportation included.',
     'tours.page.t2.title': 'Activities & Experiences',
     'tours.page.t2.desc': 'All the same incredible culinary experiences from Tour 1, without accommodation. Perfect if you already have your own place to stay in Florence or prefer to arrange your own lodging.',
@@ -498,7 +500,7 @@ const translations = {
     'availability.canada': 'Canada',
     'availability.canada.dates': 'Février & Mars 2026',
     'availability.italy': 'Italie',
-    'availability.italy.dates': 'Septembre 2026',
+    'availability.italy.dates': 'Octobre 2027',
     
     // Contact
     'contact.eyebrow': 'Contactez-nous',
@@ -657,8 +659,8 @@ const translations = {
     'tours.page.selector.title1': 'L\'Expérience Toscane Complète',
     'tours.page.selector.title2': 'Activités et Expériences',
     'tours.page.selector.title3': 'Expérience d\'une Journée',
-    'tours.page.selector.dates1': '1 – 7 Septembre 2026',
-    'tours.page.selector.dates2': '1 – 7 Septembre 2026',
+    'tours.page.selector.dates1': '1 – 7 Octobre 2027',
+    'tours.page.selector.dates2': '1 – 7 Octobre 2027',
     'tours.page.selector.dates3': 'Dates flexibles',
     'tours.page.selector.desc1': '7 jours d\'aventures culinaires avec hébergement, tous les repas, activités et transport inclus.',
     'tours.page.selector.desc2': 'Toutes les mêmes expériences culinaires. Organisez votre propre hébergement à Florence.',
@@ -669,6 +671,8 @@ const translations = {
     
     // Tour Section Headers
     'tours.page.t1.title': 'L\'Expérience Toscane Complète',
+    'tours.page.t1.price': '<strong>Prix estim\u00e9 :</strong> 7 000 $ \u2013 8 500 $ CAD',
+    'tours.page.t1.confirm': 'Toutes les activit\u00e9s, les h\u00f4tels et les prix d\u00e9finitifs seront confirm\u00e9s en <strong>f\u00e9vrier 2027</strong>.',
     'tours.page.t1.desc': 'Une semaine complète d\'aventures culinaires au cœur de Florence et de la Toscane. Hébergement, tous les repas, activités et transport inclus.',
     'tours.page.t2.title': 'Activités et Expériences',
     'tours.page.t2.desc': 'Toutes les mêmes expériences culinaires incroyables du Tour 1, sans hébergement. Parfait si vous avez déjà un logement à Florence ou préférez organiser le vôtre.',
