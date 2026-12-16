@@ -267,7 +267,7 @@ const translations = {
     
     // Tour Section Headers
     'tours.page.t1.title': 'The Full Tuscan Experience',
-    'tours.page.t1.price': '<strong>Estimated price:</strong> CAD $7,000 \u2013 $8,500',
+    'tours.page.t1.price': '<strong>Price per person:</strong> CAD $7,500 single \u00b7 CAD $8,500 double',
     'tours.page.t1.confirm': 'All activities, hotels and final prices will be confirmed in <strong>February 2027</strong>.',
     'tours.page.t1.desc': 'A complete week of culinary adventures through the heart of Florence and Tuscany. Accommodation, all meals, activities, and transportation included.',
     'tours.page.t2.title': 'Activities & Experiences',
@@ -671,7 +671,7 @@ const translations = {
     
     // Tour Section Headers
     'tours.page.t1.title': 'L\'Expérience Toscane Complète',
-    'tours.page.t1.price': '<strong>Prix estim\u00e9 :</strong> 7 000 $ \u2013 8 500 $ CAD',
+    'tours.page.t1.price': '<strong>Prix par personne :</strong> 7 500 $ CAD en solo \u00b7 8 500 $ CAD en double',
     'tours.page.t1.confirm': 'Toutes les activit\u00e9s, les h\u00f4tels et les prix d\u00e9finitifs seront confirm\u00e9s en <strong>f\u00e9vrier 2027</strong>.',
     'tours.page.t1.desc': 'Une semaine complète d\'aventures culinaires au cœur de Florence et de la Toscane. Hébergement, tous les repas, activités et transport inclus.',
     'tours.page.t2.title': 'Activités et Expériences',
